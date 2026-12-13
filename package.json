@@ -1,0 +1,16 @@
+{
+  "name": "thai-myanmar-learning",
+  "version": "1.0.0",
+  "description": "Thai-Myanmar Language Learning App",
+  "scripts": {
+    "build": "echo 'Static web ready'"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
